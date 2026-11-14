@@ -22,6 +22,7 @@ script_dir = Path(__file__).resolve().parent
 project_root = script_dir.parent 
 load_dotenv(project_root / ".env")
 
+
 PINECONE_API_KEY = os.getenv("PINECONE_API_KEY")
 
 if not PINECONE_API_KEY:
