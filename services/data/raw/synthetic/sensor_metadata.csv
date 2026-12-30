@@ -1,0 +1,91 @@
+sensor_id,shipment_id,vehicle_id,sensor_location,sensor_type,calibration_date,measurement_unit,sensor_status
+SNS0001,SHP0001,TRK001,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0002,SHP0002,TRK002,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0003,SHP0003,TRK003,Front,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0004,SHP0004,TRK004,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0005,SHP0005,TRK005,Front,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0006,SHP0006,TRK006,Near Door,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0007,SHP0007,TRK007,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0008,SHP0008,TRK008,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0009,SHP0009,TRK009,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0010,SHP0010,TRK010,Near Door,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0011,SHP0011,TRK011,Front,Temperature,2026-10-15,Celsius,Active
+SNS0012,SHP0012,TRK012,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0013,SHP0013,TRK013,Front,Humidity,2026-10-15,Percent,Active
+SNS0014,SHP0014,TRK014,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0015,SHP0015,TRK015,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0016,SHP0016,TRK016,Near Door,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0017,SHP0017,TRK017,Middle,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0018,SHP0018,TRK018,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0019,SHP0019,TRK019,Front,Temperature,2026-10-15,Celsius,Active
+SNS0020,SHP0020,TRK020,Rear,Humidity,2026-10-15,Percent,Active
+SNS0021,SHP0021,TRK021,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0022,SHP0022,TRK022,Middle,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0023,SHP0023,TRK023,Rear,Humidity,2026-10-15,Percent,Active
+SNS0024,SHP0024,TRK024,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0025,SHP0025,TRK025,Middle,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0026,SHP0026,TRK026,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0027,SHP0027,TRK027,Near Door,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0028,SHP0028,TRK028,Middle,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0029,SHP0029,TRK029,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0030,SHP0030,TRK030,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0031,SHP0031,TRK001,Front,Humidity,2026-10-15,Percent,Active
+SNS0032,SHP0032,TRK002,Middle,Humidity,2026-10-15,Percent,Active
+SNS0033,SHP0033,TRK003,Rear,Humidity,2026-10-15,Percent,Active
+SNS0034,SHP0034,TRK004,Front,Humidity,2026-10-15,Percent,Active
+SNS0035,SHP0035,TRK005,Rear,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0036,SHP0036,TRK006,Front,Temperature,2026-10-15,Celsius,Active
+SNS0037,SHP0037,TRK007,Middle,Humidity,2026-10-15,Percent,Active
+SNS0038,SHP0038,TRK008,Front,Humidity,2026-10-15,Percent,Active
+SNS0039,SHP0039,TRK009,Middle,Humidity,2026-10-15,Percent,Active
+SNS0040,SHP0040,TRK010,Front,Temperature,2026-10-15,Celsius,Active
+SNS0041,SHP0041,TRK011,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0042,SHP0042,TRK012,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0043,SHP0043,TRK013,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0044,SHP0044,TRK014,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0045,SHP0045,TRK015,Middle,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0046,SHP0046,TRK016,Middle,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0047,SHP0047,TRK017,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0048,SHP0048,TRK018,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0049,SHP0049,TRK019,Front,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0050,SHP0050,TRK020,Rear,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0051,SHP0051,TRK021,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0052,SHP0052,TRK022,Near Door,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0053,SHP0053,TRK023,Middle,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0054,SHP0054,TRK024,Rear,Humidity,2026-10-15,Percent,Active
+SNS0055,SHP0055,TRK025,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0056,SHP0056,TRK026,Front,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0057,SHP0057,TRK027,Middle,Humidity,2026-10-15,Percent,Active
+SNS0058,SHP0058,TRK028,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0059,SHP0059,TRK029,Front,Temperature,2026-10-15,Celsius,Active
+SNS0060,SHP0060,TRK030,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0061,SHP0061,TRK001,Middle,Humidity,2026-10-15,Percent,Active
+SNS0062,SHP0062,TRK002,Rear,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0063,SHP0063,TRK003,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0064,SHP0064,TRK004,Rear,Humidity,2026-10-15,Percent,Active
+SNS0065,SHP0065,TRK005,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0066,SHP0066,TRK006,Front,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0067,SHP0067,TRK007,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0068,SHP0068,TRK008,Rear,Humidity,2026-10-15,Percent,Active
+SNS0069,SHP0069,TRK009,Front,Humidity,2026-10-15,Percent,Active
+SNS0070,SHP0070,TRK010,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0071,SHP0071,TRK011,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0072,SHP0072,TRK012,Middle,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0073,SHP0073,TRK013,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0074,SHP0074,TRK014,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0075,SHP0075,TRK015,Front,Humidity,2026-10-15,Percent,Active
+SNS0076,SHP0076,TRK016,Front,Temperature,2026-10-15,Celsius,Active
+SNS0077,SHP0077,TRK017,Front,Humidity,2026-10-15,Percent,Active
+SNS0078,SHP0078,TRK018,Middle,Temperature,2026-10-15,Celsius,Needs Calibration
+SNS0079,SHP0079,TRK019,Rear,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0080,SHP0080,TRK020,Near Door,Temperature,2026-10-15,Celsius,Active
+SNS0081,SHP0081,TRK021,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0082,SHP0082,TRK022,Rear,Temperature,2026-10-15,Celsius,Active
+SNS0083,SHP0083,TRK023,Near Door,Humidity,2026-10-15,Percent,Active
+SNS0084,SHP0084,TRK024,Front,Humidity,2026-10-15,Percent,Active
+SNS0085,SHP0085,TRK025,Front,Humidity,2026-10-15,Percent,Needs Calibration
+SNS0086,SHP0086,TRK026,Middle,Humidity,2026-10-15,Percent,Active
+SNS0087,SHP0087,TRK027,Front,Humidity,2026-10-15,Percent,Active
+SNS0088,SHP0088,TRK028,Front,Temperature,2026-10-15,Celsius,Active
+SNS0089,SHP0089,TRK029,Middle,Temperature,2026-10-15,Celsius,Active
+SNS0090,SHP0090,TRK030,Middle,Temperature,2026-10-15,Celsius,Active

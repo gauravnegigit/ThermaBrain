@@ -1,0 +1,461 @@
+{
+  "dataset": "C:\\Users\\Gaurav Negi\\Documents\\Coding\\Capstone projects\\ThermaBrain\\data\\goldens\\retriever_goldens.json",
+  "pinecone_index": "fde-sop-index-gemini",
+  "embedding_setting": "GEMINI",
+  "top_k": 2,
+  "total_queries": 30,
+  "mean_contextual_precision": 0.95,
+  "mean_contextual_recall": 0.95,
+  "results": [
+    {
+      "id": "eval_001",
+      "query": "What temperature should fresh perishable cargo maintain during transportation?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_002",
+      "query": "My truck's IoT temperature sensor is showing 5.2°C. What does the SOP require me to do?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_003",
+      "query": "If my refrigerated truck has a temperature breach and the ETA is delayed by 90 minutes, what should happen?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_004",
+      "query": "At what port congestion severity should standard routing be suspended, and where should shipments be diverted?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_005",
+      "query": "A shipment is classified as High Risk and has a delay probability of 0.72. Who needs to be informed?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_006",
+      "query": "Does a High Risk shipment with a delay probability of exactly 0.65 require Tier 2 escalation?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_007",
+      "query": "What is the maximum temperature allowed for refrigerated high-risk food storage?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_008",
+      "query": "Our refrigerator temperature has crossed 8°C. What corrective action does the food safety standard prescribe?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_009",
+      "query": "How frequently should refrigeration temperatures be monitored, and what information must be recorded?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_010",
+      "query": "What temperature should chilled potentially hazardous meals have when leaving dispatch?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_011",
+      "query": "What is the maximum permitted temperature for chilled meals when loaded onto an aircraft?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_012",
+      "query": "What should the dispatch team do if food temperature exceeds the critical limit during transportation to the airport?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_013",
+      "query": "How long can food remain outside refrigeration while being transported to the airport?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_014",
+      "query": "What temperature should refrigerated food have when received from a supplier?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 0.5,
+        "passed": false,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_015",
+      "query": "What checks must be performed when receiving a food delivery from a supplier?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_016",
+      "query": "What are the acceptable temperatures inside a supplier truck for chilled, frozen, and ambient deliveries?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_017",
+      "query": "How should frozen food be transported and received according to the receiving control procedure?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_018",
+      "query": "What is the maximum temperature permitted during thawing of frozen ready-to-eat food?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_019",
+      "query": "A batch of ready-to-eat frozen food reached 9°C during thawing. Can we continue using it?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 0.5,
+        "passed": false,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_020",
+      "query": "How long can thawed ready-to-eat food be stored, and what happens if that limit is exceeded?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_021",
+      "query": "What is the maximum storage temperature for frozen food in freezer units?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_022",
+      "query": "Can we keep homemade frozen food indefinitely if the freezer maintains -18°C?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 0.0,
+        "passed": false,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 0.0,
+        "passed": false,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_023",
+      "query": "What should happen to expired food items that are discovered during storage or dispatch?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_024",
+      "query": "What is the maximum exposure time for chilled high-risk ready-to-eat food when the ambient temperature is above 21°C?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_025",
+      "query": "How often must ambient room temperature be recorded during food handling?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_026",
+      "query": "What maximum transportation temperatures does the ATP Agreement specify for different food categories?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_027",
+      "query": "What is the recommended temperature for commercial frozen storage, and how long can different frozen food categories be stored?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_028",
+      "query": "A frozen shipment has signs of thawing, including ice inside the packaging and liquid dripping. How should we investigate its temperature history?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_029",
+      "query": "Why must refrigerated trucks be pre-cooled before loading, and should the truck stop between temperature-controlled storage areas?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    },
+    {
+      "id": "eval_030",
+      "query": "A fleet manager notices that a shipment is High Risk, has a delay probability of 0.70, and its IoT temperature has reached 4.5°C. What actions are required under the available SOPs?",
+      "retrieved_chunks": 2,
+      "contextual_precision": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      },
+      "contextual_recall": {
+        "score": 1.0,
+        "passed": true,
+        "reason": ""
+      }
+    }
+  ]
+}

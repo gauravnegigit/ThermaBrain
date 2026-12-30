@@ -1,0 +1,17 @@
+{
+  "scenario_id": "SCN002",
+  "name": "Warehouse power outage affects multiple shipments",
+  "data_type": "synthetic_demo",
+  "incident_type": "Warehouse Power Outage",
+  "warehouse_id": "WH001",
+  "severity": "Critical",
+  "description": "Simulate a facility outage affecting stored shipments and reallocate them across compatible facilities.",
+  "expected_system_behaviour": [
+    "identify affected shipments",
+    "calculate transfer capacity",
+    "find compatible facilities",
+    "optimize allocations",
+    "request approval",
+    "record transfer progress"
+  ]
+}

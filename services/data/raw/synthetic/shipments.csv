@@ -1,0 +1,101 @@
+shipment_id,product_type,quantity_kg,required_temp_min_c,required_temp_max_c,vehicle_id,origin_warehouse_id,priority,shipment_status
+SHP0001,strawberry,400,2,8,TRK001,WH008,Critical,In Transit
+SHP0002,strawberry,250,2,8,TRK002,WH004,Critical,Delivered
+SHP0003,strawberry,800,2,8,TRK003,WH011,Low,In Transit
+SHP0004,pharmaceuticals,400,2,8,TRK004,WH014,Medium,At Warehouse
+SHP0005,strawberry,650,2,8,TRK005,WH004,Low,In Transit
+SHP0006,strawberry,500,2,8,TRK006,WH007,Critical,At Warehouse
+SHP0007,strawberry,800,2,8,TRK007,WH012,Critical,In Transit
+SHP0008,strawberry,250,2,8,TRK008,WH004,Low,Delivered
+SHP0009,strawberry,800,2,8,TRK009,WH001,Critical,Delivered
+SHP0010,pharmaceuticals,400,2,8,TRK010,WH009,Low,Delivered
+SHP0011,strawberry,250,2,8,TRK011,WH003,Low,Delivered
+SHP0012,dairy,250,2,6,TRK012,WH007,Medium,Delivered
+SHP0013,strawberry,250,2,8,TRK013,WH010,Critical,Delivered
+SHP0014,strawberry,500,2,8,TRK014,WH009,High,In Transit
+SHP0015,dairy,400,2,6,TRK015,WH006,High,At Warehouse
+SHP0016,strawberry,500,2,8,TRK016,WH011,Critical,At Warehouse
+SHP0017,pharmaceuticals,250,2,8,TRK017,WH015,Low,At Warehouse
+SHP0018,strawberry,250,2,8,TRK018,WH010,Low,Delivered
+SHP0019,strawberry,400,2,8,TRK019,WH005,High,In Transit
+SHP0020,dairy,500,2,6,TRK020,WH006,Medium,At Warehouse
+SHP0021,dairy,500,2,6,TRK021,WH012,Low,Delivered
+SHP0022,dairy,1000,2,6,TRK022,WH005,Low,In Transit
+SHP0023,strawberry,250,2,8,TRK023,WH015,Medium,At Warehouse
+SHP0024,strawberry,1000,2,8,TRK024,WH004,High,In Transit
+SHP0025,dairy,500,2,6,TRK025,WH014,Critical,At Warehouse
+SHP0026,pharmaceuticals,250,2,8,TRK026,WH014,Low,Delivered
+SHP0027,strawberry,250,2,8,TRK027,WH005,Low,At Warehouse
+SHP0028,dairy,500,2,6,TRK028,WH011,Medium,Delivered
+SHP0029,strawberry,650,2,8,TRK029,WH012,Low,In Transit
+SHP0030,strawberry,1000,2,8,TRK030,WH015,Medium,Delivered
+SHP0031,strawberry,800,2,8,TRK001,WH006,Medium,At Warehouse
+SHP0032,strawberry,500,2,8,TRK002,WH005,Low,At Warehouse
+SHP0033,strawberry,1000,2,8,TRK003,WH004,Low,At Warehouse
+SHP0034,dairy,650,2,6,TRK004,WH015,Medium,In Transit
+SHP0035,dairy,400,2,6,TRK005,WH013,Critical,In Transit
+SHP0036,strawberry,500,2,8,TRK006,WH015,Critical,Delivered
+SHP0037,dairy,400,2,6,TRK007,WH013,High,In Transit
+SHP0038,dairy,650,2,6,TRK008,WH002,Low,At Warehouse
+SHP0039,strawberry,650,2,8,TRK009,WH014,High,At Warehouse
+SHP0040,dairy,400,2,6,TRK010,WH014,Medium,In Transit
+SHP0041,dairy,500,2,6,TRK011,WH007,High,In Transit
+SHP0042,pharmaceuticals,500,2,8,TRK012,WH005,Critical,Delivered
+SHP0043,pharmaceuticals,500,2,8,TRK013,WH009,Low,In Transit
+SHP0044,dairy,400,2,6,TRK014,WH005,High,In Transit
+SHP0045,strawberry,500,2,8,TRK015,WH007,High,At Warehouse
+SHP0046,strawberry,250,2,8,TRK016,WH009,Critical,Delivered
+SHP0047,strawberry,1000,2,8,TRK017,WH001,Critical,In Transit
+SHP0048,strawberry,800,2,8,TRK018,WH013,Medium,At Warehouse
+SHP0049,strawberry,500,2,8,TRK019,WH011,High,Delivered
+SHP0050,dairy,500,2,6,TRK020,WH012,High,Delivered
+SHP0051,strawberry,1000,2,8,TRK021,WH007,High,Delivered
+SHP0052,strawberry,1000,2,8,TRK022,WH007,Critical,Delivered
+SHP0053,dairy,800,2,6,TRK023,WH003,High,At Warehouse
+SHP0054,strawberry,500,2,8,TRK024,WH001,High,In Transit
+SHP0055,strawberry,800,2,8,TRK025,WH010,High,At Warehouse
+SHP0056,strawberry,400,2,8,TRK026,WH011,Critical,Delivered
+SHP0057,strawberry,500,2,8,TRK027,WH002,High,In Transit
+SHP0058,dairy,400,2,6,TRK028,WH013,High,In Transit
+SHP0059,dairy,250,2,6,TRK029,WH003,Low,In Transit
+SHP0060,pharmaceuticals,250,2,8,TRK030,WH010,Critical,At Warehouse
+SHP0061,dairy,400,2,6,TRK001,WH010,Critical,At Warehouse
+SHP0062,strawberry,1000,2,8,TRK002,WH003,Low,In Transit
+SHP0063,dairy,400,2,6,TRK003,WH004,Critical,In Transit
+SHP0064,strawberry,250,2,8,TRK004,WH015,Critical,In Transit
+SHP0065,dairy,800,2,6,TRK005,WH011,High,At Warehouse
+SHP0066,strawberry,800,2,8,TRK006,WH012,Critical,Delivered
+SHP0067,strawberry,1000,2,8,TRK007,WH003,Critical,At Warehouse
+SHP0068,strawberry,1000,2,8,TRK008,WH004,High,Delivered
+SHP0069,strawberry,500,2,8,TRK009,WH004,Critical,In Transit
+SHP0070,dairy,500,2,6,TRK010,WH004,High,At Warehouse
+SHP0071,dairy,400,2,6,TRK011,WH002,Medium,In Transit
+SHP0072,strawberry,1000,2,8,TRK012,WH003,Medium,In Transit
+SHP0073,strawberry,800,2,8,TRK013,WH006,Critical,At Warehouse
+SHP0074,strawberry,650,2,8,TRK014,WH014,Critical,Delivered
+SHP0075,pharmaceuticals,800,2,8,TRK015,WH001,Critical,At Warehouse
+SHP0076,strawberry,500,2,8,TRK016,WH006,Critical,At Warehouse
+SHP0077,strawberry,800,2,8,TRK017,WH012,Medium,At Warehouse
+SHP0078,strawberry,650,2,8,TRK018,WH007,Low,At Warehouse
+SHP0079,strawberry,650,2,8,TRK019,WH011,Medium,At Warehouse
+SHP0080,pharmaceuticals,800,2,8,TRK020,WH010,Low,At Warehouse
+SHP0081,strawberry,250,2,8,TRK021,WH011,Low,Delivered
+SHP0082,strawberry,650,2,8,TRK022,WH014,Medium,In Transit
+SHP0083,strawberry,400,2,8,TRK023,WH006,Critical,At Warehouse
+SHP0084,strawberry,650,2,8,TRK024,WH015,High,At Warehouse
+SHP0085,strawberry,650,2,8,TRK025,WH002,Low,Delivered
+SHP0086,strawberry,400,2,8,TRK026,WH006,Low,Delivered
+SHP0087,strawberry,400,2,8,TRK027,WH001,Medium,In Transit
+SHP0088,strawberry,400,2,8,TRK028,WH004,Critical,Delivered
+SHP0089,strawberry,650,2,8,TRK029,WH004,High,At Warehouse
+SHP0090,strawberry,1000,2,8,TRK030,WH010,Low,In Transit
+SHP0091,pharmaceuticals,800,2,8,TRK001,WH002,Low,At Warehouse
+SHP0092,strawberry,650,2,8,TRK002,WH015,Critical,Delivered
+SHP0093,strawberry,1000,2,8,TRK003,WH010,Medium,In Transit
+SHP0094,dairy,1000,2,6,TRK004,WH005,Low,Delivered
+SHP0095,dairy,800,2,6,TRK005,WH006,Critical,Delivered
+SHP0096,strawberry,1000,2,8,TRK006,WH009,High,In Transit
+SHP0097,dairy,650,2,6,TRK007,WH014,Low,At Warehouse
+SHP0098,pharmaceuticals,650,2,8,TRK008,WH011,Medium,At Warehouse
+SHP0099,strawberry,1000,2,8,TRK009,WH009,High,Delivered
+SHP0100,dairy,650,2,6,TRK010,WH009,Critical,At Warehouse

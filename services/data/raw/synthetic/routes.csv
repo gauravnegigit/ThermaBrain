@@ -1,0 +1,16 @@
+route_id,source_location,destination_location,distance_km,estimated_travel_time_min,traffic_level,weather_condition,road_condition,route_status
+RTE001,Delhi,Noida,25,45,Low,Light Rain,Good,Open
+RTE002,Delhi,Gurugram,32,55,Moderate,Clear,Poor,Open
+RTE003,Delhi,Ghaziabad,28,50,Moderate,Clear,Good,Open
+RTE004,Delhi,Sonipat,45,65,High,Cloudy,Poor,Restricted
+RTE005,Noida,Agra,190,210,Moderate,Clear,Good,Open
+RTE006,Delhi,Jaipur,280,300,Moderate,Fog,Fair,Open
+RTE007,Gurugram,Bhiwadi,55,75,Low,Light Rain,Fair,Open
+RTE008,Delhi,Chandigarh,245,260,Low,Fog,Fair,Open
+RTE009,Delhi,Bareilly,260,280,High,Clear,Good,Open
+RTE010,Delhi,Dehradun,250,270,High,Light Rain,Good,Closed
+RTE011,Agra,Lucknow,335,330,Low,Fog,Poor,Open
+RTE012,Delhi,Panipat,95,110,High,Cloudy,Poor,Open
+RTE013,Noida,Faridabad,35,60,Moderate,Light Rain,Poor,Closed
+RTE014,Ghaziabad,Meerut,65,80,Moderate,Clear,Poor,Closed
+RTE015,Jaipur,Bhiwadi,190,190,Low,Cloudy,Poor,Open

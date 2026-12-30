@@ -1,0 +1,8 @@
+.venv
+venv
+.env
+__pycache__/
+.python-version
+uv.lock
+data/cache
+data/raw/strawberry_cold_chain

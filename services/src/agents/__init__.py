@@ -1,0 +1,1 @@
+"""Specialized FrostGuard rescue agents."""

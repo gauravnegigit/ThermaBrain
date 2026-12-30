@@ -1,0 +1,17 @@
+{
+  "scenario_id": "SCN003",
+  "name": "Route disruption delays an at-risk shipment",
+  "data_type": "synthetic_demo",
+  "incident_type": "Route Disruption",
+  "shipment_id": "SHP0002",
+  "severity": "High",
+  "description": "Simulate closure or severe delay on the planned route and compare alternate routes and destinations.",
+  "expected_system_behaviour": [
+    "identify affected route",
+    "recalculate ETA",
+    "evaluate alternate routes",
+    "re-check shipment risk",
+    "compare diversion options",
+    "request approval"
+  ]
+}

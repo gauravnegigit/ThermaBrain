@@ -1,0 +1,31 @@
+vehicle_id,vehicle_name,vehicle_type,current_latitude,current_longitude,current_load_kg,max_capacity_kg,refrigeration_status,driver_id,availability_status
+TRK001,Reefer Truck 001,Small Reefer,28.22208,76.84724,342,1000,Operational,DRV001,Maintenance
+TRK002,Reefer Truck 002,Small Reefer,28.37152,79.40699,391,3000,Operational,DRV002,Available
+TRK003,Reefer Truck 003,Small Reefer,26.84976,80.957,1636,3000,Failed,DRV003,Available
+TRK004,Reefer Truck 004,Medium Reefer,27.19217,77.98342,526,3000,Failed,DRV004,In Transit
+TRK005,Reefer Truck 005,Small Reefer,28.43176,77.30963,389,1500,Failed,DRV005,Available
+TRK006,Reefer Truck 006,Large Reefer,28.98133,76.99227,1140,2000,Operational,DRV006,In Transit
+TRK007,Reefer Truck 007,Medium Reefer,28.55197,77.39693,940,3000,Operational,DRV007,Maintenance
+TRK008,Reefer Truck 008,Large Reefer,28.52189,77.38047,281,1000,Operational,DRV008,Available
+TRK009,Reefer Truck 009,Medium Reefer,26.91918,75.78054,958,2000,Warning,DRV009,Available
+TRK010,Reefer Truck 010,Large Reefer,28.23183,76.8674,1447,2000,Operational,DRV010,Maintenance
+TRK011,Reefer Truck 011,Small Reefer,28.36511,79.4189,1340,1500,Operational,DRV011,Maintenance
+TRK012,Reefer Truck 012,Small Reefer,29.00919,77.03035,610,1000,Warning,DRV012,Available
+TRK013,Reefer Truck 013,Large Reefer,28.65993,77.46157,1010,3000,Failed,DRV013,Available
+TRK014,Reefer Truck 014,Small Reefer,28.42115,77.31975,1397,1500,Failed,DRV014,Maintenance
+TRK015,Reefer Truck 015,Small Reefer,26.93727,75.76922,1210,2000,Operational,DRV015,Available
+TRK016,Reefer Truck 016,Small Reefer,29.39727,76.9781,632,1000,Operational,DRV016,In Transit
+TRK017,Reefer Truck 017,Medium Reefer,26.91386,75.81085,223,3000,Operational,DRV017,Maintenance
+TRK018,Reefer Truck 018,Large Reefer,26.83871,80.93588,523,2000,Failed,DRV018,Available
+TRK019,Reefer Truck 019,Large Reefer,28.3801,79.43078,417,2000,Warning,DRV019,Maintenance
+TRK020,Reefer Truck 020,Small Reefer,26.82934,80.95933,1304,3000,Operational,DRV020,Maintenance
+TRK021,Reefer Truck 021,Small Reefer,28.97369,77.00825,829,2500,Operational,DRV021,Available
+TRK022,Reefer Truck 022,Small Reefer,28.64848,77.4531,341,3000,Operational,DRV022,Available
+TRK023,Reefer Truck 023,Large Reefer,28.19326,76.86138,1442,2500,Failed,DRV023,Available
+TRK024,Reefer Truck 024,Large Reefer,26.83729,80.97096,964,1500,Failed,DRV024,Maintenance
+TRK025,Reefer Truck 025,Small Reefer,27.16293,78.0,802,1000,Operational,DRV025,Maintenance
+TRK026,Reefer Truck 026,Small Reefer,28.67959,77.43174,269,1000,Operational,DRV026,In Transit
+TRK027,Reefer Truck 027,Small Reefer,28.52442,77.39027,1304,3000,Operational,DRV027,Maintenance
+TRK028,Reefer Truck 028,Medium Reefer,30.72045,76.77805,1033,3000,Operational,DRV028,Available
+TRK029,Reefer Truck 029,Medium Reefer,28.53168,77.38935,1693,2500,Operational,DRV029,Maintenance
+TRK030,Reefer Truck 030,Small Reefer,28.20513,76.85197,311,1000,Operational,DRV030,Available

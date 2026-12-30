@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCN004",
+  "name": "Two incidents compete for limited cold-storage capacity",
+  "data_type": "synthetic_demo",
+  "incident_ids": [
+    "INC0001",
+    "INC0002"
+  ],
+  "severity": "Critical",
+  "description": "Simulate concurrent rescue requests competing for warehouse capacity and demonstrate prioritization and concurrency-safe reservations.",
+  "expected_system_behaviour": [
+    "evaluate both incidents",
+    "calculate capacity demand",
+    "optimize allocation",
+    "prevent double booking",
+    "explain unallocated demand",
+    "request approval"
+  ]
+}

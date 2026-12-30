@@ -1,0 +1,19 @@
+{
+  "scenario_id": "SCN001",
+  "name": "Refrigeration failure on strawberry shipment",
+  "data_type": "synthetic_demo",
+  "incident_type": "Refrigeration Failure",
+  "shipment_id": "SHP0001",
+  "severity": "Critical",
+  "description": "Simulate a reefer failure and rising temperature. Compare repair and diversion to compatible cold storage.",
+  "expected_system_behaviour": [
+    "ingest incident",
+    "assess shipment risk",
+    "find compatible warehouses",
+    "check route and capacity",
+    "generate ranked rescue plan",
+    "pause for manager approval",
+    "simulate approved execution",
+    "write audit events"
+  ]
+}
